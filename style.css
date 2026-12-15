@@ -1,0 +1,1022 @@
+
+/* IMPOSTAZIONI GENERALI */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263638;
+    background-color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* MENU */
+
+header {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span,
+footer span {
+    color: #75b9c3;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #526568;
+    font-size: 13px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #68aeb8;
+}
+
+/* PRESENTAZIONE */
+
+.hero {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 25px;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.hero-text {
+    width: 40%;
+}
+
+.soprattitolo {
+    color: #72b5bf;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+h1 em,
+h2 em {
+    color: #78b9c2;
+    font-weight: normal;
+}
+
+.hero-text > p:not(.soprattitolo) {
+    color: #748184;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.hero-image {
+    width: 60%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+}
+
+.bottone {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 20px;
+    background-color: #78b9c2;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* INTRODUZIONE */
+
+.introduzione {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 25px;
+    border-top: 1px solid #eeeeee;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: normal;
+}
+
+.introduzione > p {
+    width: 100%;
+    color: #748184;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* DATI */
+
+.dati {
+    max-width: 1100px;
+    margin: 20px auto 60px;
+    padding: 0 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.dato {
+    flex: 1;
+    padding: 25px;
+    background-color: #e8f5f6;
+}
+
+.dato h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.dato p {
+    color: #718184;
+    font-size: 12px;
+}
+
+/* SEZIONE ISOLE */
+
+.isole {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px 25px 70px;
+}
+
+.isole h2 {
+    margin-bottom: 30px;
+}
+
+.griglia {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    width: 33.33%;
+    border: 1px solid #eeeeee;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-text {
+    padding: 18px;
+}
+
+.card-text p {
+    color: #72b5bf;
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+
+.card-text h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.card-text span {
+    display: block;
+    font-size: 12px;
+    color: #748184;
+    margin-bottom: 18px;
+}
+
+.card-text a {
+    color: #68aeb8;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #edf6f6;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer h3 {
+    font-size: 22px;
+}
+
+footer p {
+    color: #748184;
+    font-size: 12px;
+}
+
+/* VERSIONE MOBILE */
+
+@media (max-width: 700px) {
+
+    header {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 35px 20px;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 220px;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+
+    .introduzione {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .introduzione > p {
+        width: 100%;
+    }
+
+    .dati {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+
+    .griglia {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+}
+
+
+
+
+
+
+/* PAGINA LIPARI */
+
+.lipari-hero {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 25px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.lipari-titolo {
+    width: 40%;
+}
+
+.lipari-titolo h1 {
+    font-size: 65px;
+}
+
+.lipari-titolo p:last-child {
+    color: #748184;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.lipari-hero img {
+    width: 60%;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+/* PRESENTAZIONE */
+
+.lipari-presentazione {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 25px;
+    border-top: 1px solid #eeeeee;
+}
+
+.lipari-presentazione h2 {
+    margin-bottom: 20px;
+}
+
+.lipari-presentazione p:last-child {
+    max-width: 700px;
+    color: #748184;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* INFORMAZIONI */
+
+.lipari-info {
+    max-width: 1100px;
+    margin: 20px auto 60px;
+    padding: 0 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.lipari-info div {
+    flex: 1;
+    padding: 25px;
+    background-color: #e8f5f6;
+}
+
+.lipari-info h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.lipari-info p {
+    color: #748184;
+    font-size: 12px;
+}
+
+
+/* INVERNO */
+
+.lipari-inverno {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 25px 60px;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.inverno-img {
+    width: 50%;
+}
+
+.inverno-img img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.inverno-testo {
+    width: 50%;
+}
+
+.inverno-testo h2 {
+    margin-bottom: 20px;
+}
+
+.inverno-testo p:last-child {
+    color: #748184;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* SERVIZI */
+
+.lipari-servizi {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 25px;
+    border-top: 1px solid #eeeeee;
+}
+
+.lipari-servizi h2 {
+    margin-bottom: 25px;
+}
+
+.servizi-griglia {
+    display: flex;
+    gap: 20px;
+}
+
+.servizi-griglia div {
+    flex: 1;
+    background-color: #edf6f6;
+    padding: 22px;
+}
+
+.servizi-griglia h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.servizi-griglia p {
+    color: #748184;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* GALLERIA */
+
+.lipari-galleria {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 25px 65px;
+}
+
+.lipari-galleria h2 {
+    margin-bottom: 25px;
+}
+
+.galleria {
+    display: flex;
+    gap: 20px;
+}
+
+.galleria img {
+    width: 50%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+/* FOOTER */
+
+footer a {
+    text-decoration: none;
+    color: #68aeb8;
+    font-size: 12px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .lipari-hero,
+    .lipari-inverno {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .lipari-titolo,
+    .lipari-hero img,
+    .inverno-img,
+    .inverno-testo {
+        width: 100%;
+    }
+
+    .lipari-info {
+        flex-direction: column;
+    }
+
+    .servizi-griglia {
+        flex-direction: column;
+    }
+
+    .galleria {
+        flex-direction: column;
+    }
+
+    .galleria img {
+        width: 100%;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* PAGINA LIPARI */
+
+.lipari-hero {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 25px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.lipari-titolo {
+    width: 40%;
+}
+
+.lipari-titolo h1 {
+    font-size: 65px;
+}
+
+.lipari-titolo p:last-child {
+    color: #748184;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.lipari-hero img {
+    width: 60%;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+/* PRESENTAZIONE */
+
+.lipari-presentazione {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 25px;
+    border-top: 1px solid #eeeeee;
+}
+
+.lipari-presentazione h2 {
+    margin-bottom: 20px;
+}
+
+.lipari-presentazione p:last-child {
+    max-width: 700px;
+    color: #748184;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* INFORMAZIONI */
+
+.lipari-info {
+    max-width: 1100px;
+    margin: 20px auto 60px;
+    padding: 0 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.lipari-info div {
+    flex: 1;
+    padding: 25px;
+    background-color: #e8f5f6;
+}
+
+.lipari-info h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.lipari-info p {
+    color: #748184;
+    font-size: 12px;
+}
+
+
+/* INVERNO */
+
+.lipari-inverno {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 25px 60px;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.inverno-img {
+    width: 50%;
+}
+
+.inverno-img img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.inverno-testo {
+    width: 50%;
+}
+
+.inverno-testo h2 {
+    margin-bottom: 20px;
+}
+
+.inverno-testo p:last-child {
+    color: #748184;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* SERVIZI */
+
+.lipari-servizi {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 25px;
+    border-top: 1px solid #eeeeee;
+}
+
+.lipari-servizi h2 {
+    margin-bottom: 25px;
+}
+
+.servizi-griglia {
+    display: flex;
+    gap: 20px;
+}
+
+.servizi-griglia div {
+    flex: 1;
+    background-color: #edf6f6;
+    padding: 22px;
+}
+
+.servizi-griglia h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.servizi-griglia p {
+    color: #748184;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* GALLERIA */
+
+.lipari-galleria {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 25px 65px;
+}
+
+.lipari-galleria h2 {
+    margin-bottom: 25px;
+}
+
+.galleria {
+    display: flex;
+    gap: 20px;
+}
+
+.galleria img {
+    width: 50%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+/* FOOTER */
+
+footer a {
+    text-decoration: none;
+    color: #68aeb8;
+    font-size: 12px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .lipari-hero,
+    .lipari-inverno {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .lipari-titolo,
+    .lipari-hero img,
+    .inverno-img,
+    .inverno-testo {
+        width: 100%;
+    }
+
+    .lipari-info {
+        flex-direction: column;
+    }
+
+    .servizi-griglia {
+        flex-direction: column;
+    }
+
+    .galleria {
+        flex-direction: column;
+    }
+
+    .galleria img {
+        width: 100%;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* PAGINA LIPARI */
+
+.lipari-hero {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 25px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.lipari-titolo {
+    width: 40%;
+}
+
+.lipari-titolo h1 {
+    font-size: 65px;
+}
+
+.lipari-titolo p:last-child {
+    color: #748184;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.lipari-hero img {
+    width: 60%;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+/* PRESENTAZIONE */
+
+.lipari-presentazione {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 25px;
+    border-top: 1px solid #eeeeee;
+}
+
+.lipari-presentazione h2 {
+    margin-bottom: 20px;
+}
+
+.lipari-presentazione p:last-child {
+    max-width: 700px;
+    color: #748184;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* INFORMAZIONI */
+
+.lipari-info {
+    max-width: 1100px;
+    margin: 20px auto 60px;
+    padding: 0 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.lipari-info div {
+    flex: 1;
+    padding: 25px;
+    background-color: #e8f5f6;
+}
+
+.lipari-info h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.lipari-info p {
+    color: #748184;
+    font-size: 12px;
+}
+
+
+/* INVERNO */
+
+.lipari-inverno {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 25px 60px;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.inverno-img {
+    width: 50%;
+}
+
+.inverno-img img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.inverno-testo {
+    width: 50%;
+}
+
+.inverno-testo h2 {
+    margin-bottom: 20px;
+}
+
+.inverno-testo p:last-child {
+    color: #748184;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* SERVIZI */
+
+.lipari-servizi {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 25px;
+    border-top: 1px solid #eeeeee;
+}
+
+.lipari-servizi h2 {
+    margin-bottom: 25px;
+}
+
+.servizi-griglia {
+    display: flex;
+    gap: 20px;
+}
+
+.servizi-griglia div {
+    flex: 1;
+    background-color: #edf6f6;
+    padding: 22px;
+}
+
+.servizi-griglia h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.servizi-griglia p {
+    color: #748184;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* GALLERIA */
+
+.lipari-galleria {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 25px 65px;
+}
+
+.lipari-galleria h2 {
+    margin-bottom: 25px;
+}
+
+.galleria {
+    display: flex;
+    gap: 20px;
+}
+
+.galleria img {
+    width: 50%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+/* FOOTER */
+
+footer a {
+    text-decoration: none;
+    color: #68aeb8;
+    font-size: 12px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .lipari-hero,
+    .lipari-inverno {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .lipari-titolo,
+    .lipari-hero img,
+    .inverno-img,
+    .inverno-testo {
+        width: 100%;
+    }
+
+    .lipari-info {
+        flex-direction: column;
+    }
+
+    .servizi-griglia {
+        flex-direction: column;
+    }
+
+    .galleria {
+        flex-direction: column;
+    }
+
+    .galleria img {
+        width: 100%;
+    }
+
+}
+
+
+
+
+
+
+
